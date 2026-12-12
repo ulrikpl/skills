@@ -1,3 +1,6 @@
+> **This fork (ulrikpl/skills)** holds three own changes on `main`: the naming rule in to-spec and to-tickets, parallel labels and the contradiction check in to-tickets. Claude Code installs the plugin from this fork on the Mac and the cockpit VM.
+> To take Matt Pocock's updates: `git remote add upstream https://github.com/mattpocock/skills.git` (once), then `git fetch upstream && git merge upstream/main`, fix any conflict in the changed skills, push, and run `claude plugin marketplace update mattpocock && claude plugin update mattpocock-skills@mattpocock`.
+
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
     <picture>
