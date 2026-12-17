@@ -1,4 +1,4 @@
-> **This fork (ulrikpl/skills)** holds four own changes on `main`: the naming rule in to-spec and to-tickets, and in to-tickets parallel labels, the contradiction check, and a "Blocked by" section always written to match the native links. Claude Code installs the plugin from this fork on the Mac and the cockpit VM.
+> **This fork (ulrikpl/skills)** holds five own changes on `main`: the naming rule in to-spec and to-tickets, and in to-tickets parallel labels, the contradiction check, a "Blocked by" section always written to match the native links, and a size check (no ticket of its own for a change of a few lines; each ticket in the quiz shows its size and run cost). Claude Code installs the plugin from this fork on the Mac and the cockpit VM.
 > To take Matt Pocock's updates: `git remote add upstream https://github.com/mattpocock/skills.git` (once), then `git fetch upstream && git merge upstream/main`, fix any conflict in the changed skills, push, and run `claude plugin marketplace update mattpocock && claude plugin update mattpocock-skills@mattpocock`.
 
 <p>

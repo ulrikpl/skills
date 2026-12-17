@@ -49,6 +49,14 @@ Before the quiz, read every drafted ticket in full (what it delivers and its acc
 
 Fix each contradiction in the ticket text: take the reading the spec supports and say in the ticket which reading it is. Only when the spec does not decide, ask the user one plain question. Run the check again on the final ticket text right before publishing in step 5.
 
+### 3b. Check the size of each ticket
+
+Every ticket costs a fixed amount to run, whatever its size: on the user's workflow cockpit about 3 USD and an hour (plan, plan review, build, code review, live checks, PR checks), also when it changes one word. Before the quiz, judge how big each drafted ticket's change is:
+
+- **A change of a few lines** (one value, one word, one style) is never a ticket of its own. Fold it into the drafted ticket that changes the same area. When no ticket changes that area and the change is only cosmetic, drop it and say in the quiz that you dropped it.
+- **Several small items** go into one ticket together.
+- **A tiny change that really must ship alone:** warn the user in one plain line in the quiz ("This ticket only changes <what>; its run costs about 3 USD and an hour.") and publish it only on their yes.
+
 ### 4. Quiz the user
 
 Present the proposed breakdown as a numbered list. For each ticket, show:
@@ -56,6 +64,7 @@ Present the proposed breakdown as a numbered list. For each ticket, show:
 - **Title**: short descriptive name
 - **Blocked by**: which other tickets (if any) must complete first
 - **What it delivers**: the end-to-end behaviour this ticket makes work
+- **Size and cost**: roughly how big the change is (a few lines, one file, several files) and what its run costs: about 3 USD and an hour as a floor, more for larger work
 
 Ask the user:
 
