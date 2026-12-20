@@ -30,6 +30,8 @@ The other half of the design is the split between facts and decisions. Facts are
 
 The frontier has one limit. The agent chooses it by judgement; it does not compute it from a graph. So it can put two questions in one round and only later find that one answer should have changed the other. The only guard is to tell it. That reopens the affected branch in the next round.
 
+When the session is about something that will be built, and the project's `CLAUDE.md` or `AGENTS.md` names a principles file, the agent reads that file before its first question. A project that names none is grilled as before.
+
 ## What lives here and what lives in the wrappers
 
 This page covers the mechanism. The wrapper skills' pages answer the questions people ask most often.
