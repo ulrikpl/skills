@@ -16,7 +16,13 @@ The issue tracker and triage label vocabulary should have been provided to you. 
 
 Check with the user that these seams match their expectations.
 
-3. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
+3. **When the work comes from a card** (a build card on the tracker, such as a Linear issue the conversation names): the spec builds the whole card, never a part of it. Read the card in full and list every deliverable it names (each "What to build" item or checkbox) and every line of its "Done when".
+   - Its "Done when" must be agreed. When the card has none, or says it is still to be agreed, stop and tell the user: the grilling settles it first.
+   - Every deliverable and every "Done when" line must be covered by at least one user story of the spec. Fill the section "The card's deliverables" in the template with that map: one row per item, with the numbers of the stories that build it.
+   - When an item cannot be built in this spec (too big, not decided, waiting for other work), do not publish. Tell the user which items are left and that the card must be split first, so that every card can be built whole by one spec. The project's rules say how a card is split. Never move a card's item to "Out of Scope".
+   - "Out of Scope" may only name what the card itself does not ask for.
+
+4. Write the spec using the template below, then publish it to the project issue tracker. Apply the `ready-for-agent` triage label - no need for additional triage.
 
 <spec-template>
 
@@ -64,9 +70,17 @@ A list of testing decisions that were made. Include:
 - Which modules will be tested
 - Prior art for the tests (i.e. similar types of tests in the codebase)
 
+## The card's deliverables
+
+Only when the spec comes from a card: one row per deliverable and per "Done when" line of the card, in the card's words, with the user stories that build it. No row without a story.
+
+| Card item | User stories |
+|---|---|
+| <deliverable or "Done when" line> | <story numbers> |
+
 ## Out of Scope
 
-A description of the things that are out of scope for this spec.
+A description of the things that are out of scope for this spec. When the spec comes from a card, only what the card itself does not ask for.
 
 ## Further Notes
 
